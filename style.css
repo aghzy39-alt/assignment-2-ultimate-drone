@@ -1,0 +1,236 @@
+* {
+  margin:0 ;
+  
+  box-sizing: border-box;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+}
+
+body {
+}
+
+.navbar {
+  background-color: #f5f3ff;
+  padding: 16px 40px;
+  border-bottom: 1px solid #e5e0f7;
+  position: sticky;
+  top:0;
+
+  
+}
+
+.navbar::after {
+  content: "";
+  display: table;
+  clear: both;
+}
+
+.brand {
+  float: left;
+  text-decoration: none;
+  color: #1f2937;
+}
+
+.logo-icon {
+  float: left;
+  width: 34px;
+  height: 34px;
+  background-color: #7c3aed;
+  border-radius: 8px;
+  margin-right: 12px;
+  padding: 5px;
+  overflow: hidden;
+}
+
+.logo-icon img {
+  width: 100%;
+  height: 100%;
+  display: block;
+  mix-blend-mode: screen;
+}
+
+.logo-text {
+  float: left;
+  font-size: 20px;
+  font-weight: 700;
+  line-height: 34px;
+}
+
+.nav-links {
+  float: right;
+  list-style: none;
+  margin-top: 6px;
+}
+
+.nav-links li {
+  float: left;
+  margin-left: 28px;
+}
+
+.nav-links a {
+  text-decoration: none;
+  color: #374151;
+  font-size: 15px;
+  font-weight: 500;
+  padding-bottom: 4px;
+}
+
+.nav-links a:hover {
+  color: #7c3aed;
+}
+
+.nav-links a.active {
+  color: #7c3aed;
+  border-bottom: 2px solid #7c3aed;
+}
+#active .vip  img{
+    width: 40%;
+    margin-left:60px;
+    border-radius: 20px;
+    position: relative;
+    
+}
+
+#active .vip  p{
+    background-color:#8E51FF ;
+    border-radius: 10px;
+    width: 5%;
+    position: absolute;
+    top:100px;
+    color:white;
+    font-size: 17px;
+    
+}
+.vip .text {
+    background-color:#A684FF ;
+    border-radius:10px ;
+    display:inline-block;
+    color:white;
+    padding: 5px 10px;
+}
+.vip h1{
+font-size: 42px;
+color:#333333
+}
+.vip h1 span{
+    color:#8E51FF;
+}
+.vip button{
+    background-color: #8E51FF;
+    border: none;
+    color: white;
+    width: 45%;
+    padding: 20px 20px;
+    border-radius: 10px;
+    font-size: 25px;
+
+}
+.zz {
+    font-size:30px ;
+
+}
+.zz span{
+    background-color: #FFE2E2;
+    color:#EC3135;
+    font-size: 16px;
+    border-radius: 10px;
+    
+    
+}
+.vip{
+    text-align: center;
+}
+.demo{
+    background-color:#F7F5FF ;
+}
+
+#specifications .demo .momo span{
+color:#9C79FF;
+}
+#specifications .demo .momo h2{
+    font-size: 35px;
+    
+}
+#specifications .demo .momo p{
+    font-size: 25px;
+}
+#specifications .momo{
+  text-align: center;
+  padding-top: 50px;
+}
+#specifications .dmc{
+  background-color: white;
+  width: 29%;
+  border-radius: 20px;
+  padding: 30px;
+  margin:30px ;
+  
+}
+#specifications .dmc  img{
+  background-color:#EDE9FE ;
+  border-radius: 10px;
+}
+#specifications .dmc  p span {
+color:#8E51FF;
+}
+#specifications .dmc  hr{
+background-color: #F9F8FC;
+}
+#specifications .dmc  h1{
+  color:#7958A1;
+}
+#specifications .dmc h3{
+  font-size: 24px;
+}
+#specifications .dmc :hover{
+  
+  transform:scale(1.03)  ;
+  transition-property:  transform ;
+  transition-duration: 1s ;
+  
+}
+#specifications .dmc{
+  display:inline-block ;
+}
+.dmc .mm span{
+  color:#63AEC0 ;
+}
+.dmc .vv span{
+  color: #A76BFF;
+}
+
+.end{
+  background-color:#101828 ;
+}
+.end .hh{
+  display:inline-block;
+  padding-top: 40px;
+  padding-left: 30px;
+  
+}
+.end .hh h3{
+  color: white;
+  font-size: 29px;
+}
+.end .hh img{
+  background-color: #7F22FE;
+  border-radius: 5px;
+
+}
+.end  p{
+  color: white;
+  padding-top:40px ;
+  padding-left: 30px;
+}
+.end hr{
+  margin: 20px 100px ;
+}
+.kk{
+  padding-bottom:50px ;
+}
+
+  
+
+
+
+
+
